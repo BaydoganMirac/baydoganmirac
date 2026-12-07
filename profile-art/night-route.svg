@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" aria-labelledby="title desc">
+  <title id="title">Miraç Baydoğan · Software Engineer</title>
+  <desc id="desc">An illuminated route winds through a night map beside the name Miraç Baydoğan.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#071019"/>
+      <stop offset="1" stop-color="#111e2b"/>
+    </linearGradient>
+    <radialGradient id="map-light">
+      <stop stop-color="#2d5266" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#182b3c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop offset=".1" stop-color="#08111a"/>
+      <stop offset=".69" stop-color="#08111a" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#08111a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="trail" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fd713b" stop-opacity=".2"/>
+      <stop offset=".48" stop-color="#ff8050"/>
+      <stop offset="1" stop-color="#ffd38b"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#9fcde1" stroke-opacity=".13"/>
+    </pattern>
+    <path id="contour" d="M480 478C502 369 524 301 601 288C665 277 746 312 784 260C827 202 718 189 745 143C770 100 861 147 913 91C948 55 922 20 990 -32"/>
+    <path id="route" pathLength="1000" d="M509 414C544 319 583 295 645 303C727 314 793 322 826 269C856 221 766 191 791 157C814 124 877 154 914 117C939 93 925 69 963 33"/>
+    <style>
+      .headlight { animation: travel 5.2s cubic-bezier(.45, .08, .5, .95) 2; }
+      @keyframes travel { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: -95; } }
+      @media (prefers-reduced-motion: reduce) { .headlight { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1000" height="372" fill="url(#night)"/>
+  <ellipse cx="805" cy="161" rx="393" ry="260" fill="url(#map-light)"/>
+  <path d="M420 0h580v372H420z" fill="url(#grid)"/>
+  <g fill="none" stroke="#9fcde1" stroke-opacity=".24" stroke-width="1.25">
+    <use href="#contour" transform="translate(-91 -68)"/>
+    <use href="#contour" transform="translate(-79 -54)"/>
+    <use href="#contour" transform="translate(-67 -40)"/>
+    <use href="#contour" transform="translate(-55 -26)"/>
+    <use href="#contour" transform="translate(-43 -12)"/>
+    <use href="#contour" transform="translate(-31 2)"/>
+    <use href="#contour" transform="translate(-19 16)"/>
+    <use href="#contour" transform="translate(-7 30)"/>
+    <use href="#contour" transform="translate(28 56)"/>
+    <use href="#contour" transform="translate(40 70)"/>
+    <use href="#contour" transform="translate(52 84)"/>
+    <use href="#contour" transform="translate(64 98)"/>
+    <use href="#contour" transform="translate(76 112)"/>
+  </g>
+  <rect width="735" height="372" fill="url(#fade)"/>
+  <g fill="none" stroke-linecap="round">
+    <use href="#route" stroke="#f57345" stroke-opacity=".17" stroke-width="23"/>
+    <use href="#route" stroke="url(#trail)" stroke-width="4"/>
+    <use class="headlight" href="#route" stroke="#fff9df" stroke-width="6" stroke-dasharray="58 942" stroke-dashoffset="1000"/>
+    <circle cx="963" cy="33" r="13" stroke="#ffd38b" stroke-opacity=".55"/>
+    <circle cx="963" cy="33" r="4.5" fill="#fff2ce"/>
+  </g>
+  <path d="M61 69h47" stroke="#ff9866" stroke-width="4"/>
+  <g fill="#f5f4eb" font-family="Arial, sans-serif" font-size="105" font-weight="800" letter-spacing="-6">
+    <text x="55" y="173">Miraç</text>
+    <text x="55" y="268">Baydoğan</text>
+  </g>
+  <text x="62" y="325" fill="#c6d7df" font-family="Arial, sans-serif" font-size="32">Software engineer</text>
+</svg>

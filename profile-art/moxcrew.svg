@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-labelledby="title desc">
+  <title id="title">Moxcrew</title>
+  <desc id="desc">A local-first desktop workspace for planning and running projects with AI agents.</desc>
+  <defs>
+    <linearGradient id="workspace" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#162049"/>
+      <stop offset="1" stop-color="#1b3677"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="156" fill="url(#workspace)"/>
+  <g fill="none" stroke="#a1baff" stroke-width="2.5">
+    <path d="M625 78h35c23 0 20 -39 47 -39h75M660 78h166M660 78c23 0 20 39 47 39h75"/>
+    <circle cx="660" cy="78" r="7" fill="#1a2c60"/>
+    <circle cx="782" cy="39" r="6" fill="#1a2c60"/>
+    <circle cx="826" cy="78" r="8" fill="#adc4ff"/>
+    <circle cx="782" cy="117" r="6" fill="#1a2c60"/>
+  </g>
+  <text x="28" y="65" font-family="Arial, sans-serif" font-size="48" font-weight="750" fill="#f0f4ff">Moxcrew</text>
+  <text x="30" y="112" font-family="Arial, sans-serif" font-size="28" fill="#cad9ff">A local-first workspace for AI agents</text>
+  <path d="M902 78h58m-20 -19l19 19l-19 19" fill="none" stroke="#c2d3ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

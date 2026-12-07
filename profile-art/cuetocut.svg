@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-labelledby="title desc">
+  <title id="title">CueToCut</title>
+  <desc id="desc">A Windows studio for creating, reviewing, and revising short videos.</desc>
+  <defs>
+    <linearGradient id="studio" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#192720"/>
+      <stop offset="1" stop-color="#27453a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="156" fill="url(#studio)"/>
+  <path d="M615 43h235M615 76h235M615 110h235" stroke="#729689" stroke-opacity=".62"/>
+  <g fill="#87bc9d">
+    <rect x="626" y="49" width="64" height="17" rx="3"/>
+    <rect x="695" y="49" width="67" height="17" rx="3" opacity=".5"/>
+    <rect x="767" y="49" width="68" height="17" rx="3" opacity=".7"/>
+    <rect x="650" y="83" width="107" height="17" rx="3" opacity=".43"/>
+    <rect x="762" y="83" width="42" height="17" rx="3" opacity=".55"/>
+  </g>
+  <path d="M736 38v80m-7 -82h14l-7 8z" fill="#e3fbc8" stroke="#e3fbc8" stroke-width="2"/>
+  <text x="28" y="65" font-family="Arial, sans-serif" font-size="48" font-weight="750" fill="#e9f8ec">CueToCut</text>
+  <text x="30" y="112" font-family="Arial, sans-serif" font-size="28" fill="#c0e5d0">Create, review, and revise short videos</text>
+  <path d="M902 78h58m-20 -19l19 19l-19 19" fill="none" stroke="#bdebd4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

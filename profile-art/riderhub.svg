@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-labelledby="title desc">
+  <title id="title">RiderHub</title>
+  <desc id="desc">Live voice, route replay, and group rides on iOS and Android.</desc>
+  <defs>
+    <linearGradient id="road" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#241614"/>
+      <stop offset="1" stop-color="#40231a"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="156"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="156" fill="url(#road)"/>
+    <g fill="none" stroke="#ffab77" stroke-width="2" stroke-opacity=".34">
+      <path d="M590 181C619 114 686 138 707 103C735 55 651 45 700 -15"/>
+      <path d="M621 181C650 114 717 138 738 103C766 55 682 45 731 -15"/>
+      <path d="M642 181C671 114 738 138 759 103C787 55 703 45 752 -15"/>
+    </g>
+    <path d="M676 181C705 114 772 138 793 103C821 55 737 45 786 -15" fill="none" stroke="#ffa96c" stroke-width="4.5"/>
+    <circle cx="793" cy="103" r="6" fill="#ffdcab"/>
+  </g>
+  <text x="28" y="65" font-family="Arial, sans-serif" font-size="48" font-weight="750" fill="#fff2e8">RiderHub</text>
+  <text x="30" y="112" font-family="Arial, sans-serif" font-size="28" fill="#ffd1b5">Voice rooms, route replay, group rides</text>
+  <path d="M902 78h58m-20 -19l19 19l-19 19" fill="none" stroke="#ffbd8e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
