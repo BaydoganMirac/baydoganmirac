@@ -9,7 +9,7 @@ Software engineer at **Jotform**. I build desktop tools, mobile apps, and web pr
 
 [![RiderHub — voice rooms, route replay, and group rides](./profile-art/riderhub.svg)](https://riderhub.app/en)
 
-[RiderHub website](https://riderhub.app/en) · [Google Play](https://play.google.com/store/apps/details?id=com.bmlabs.riderhub)
+[RiderHub website](https://riderhub.app/en) · [Google Play](https://play.google.com/store/apps/details?id=com.bmlabs.riderhub) · [App Store](https://apps.apple.com/tr/app/riderhub-for-riders/id6755540913)
 
 [![Moxcrew — a local-first workspace for AI agents](./profile-art/moxcrew.svg)](https://github.com/BaydoganMirac/moxcrew)
 
